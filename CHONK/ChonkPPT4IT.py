@@ -148,14 +148,14 @@ class Chonk:
         return f"{[self._data[i] for i in range(self._size)]}"
     
 
-c = Chonk(-2)
+# c = Chonk(-2)
 
-print(c)
-print(len(c))
-# c.yoink(-1)
+# print(c)
+# print(len(c))
+# # c.yoink(-1)
 
-b = Chonk(4)
-b.yeet_in(43)
-b.yeet_in(333)
-b.yeet_in(299)
-print(b)
+# b = Chonk(4)
+# b.yeet_in(43)
+# b.yeet_in(333)
+# b.yeet_in(299)
+# print(b)
