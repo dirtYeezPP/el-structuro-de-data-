@@ -108,3 +108,90 @@ HAN ÄR SÅ ROLIG.
  Source - https://stackoverflow.com/a/41276151
  Posted by Right leg, modified by community. See post 'Timeline' for change history
  Retrieved 2026-11-30, License - CC BY-SA 3.0
+
+
+### SOME INTAKE FROM PREVIOUS LESSONS 
+arv i pyton klass yes 
+``` py 
+class Animal:
+    def __init__(self, name, age):
+        self.name = name 
+        self.age = age 
+
+    def __str__(self):
+        return(f"Animal named: {self.name}, is {self.age} years old.")
+    def sound(self): 
+        print(f"raaaaaawr")
+    def description(self): 
+        print(f"Animal with name: {self.name}, and age: {self.age}")
+    def feed(self): 
+        print(f"The animal is eating")
+    def play(self): 
+        print(f"animal is playing")
+
+class Dog(Animal): 
+    def __init__(self, name, age):
+        super().__init__(name, age)
+
+    def __str__(self):
+        return f"{super().__str__()}"
+
+    def sound(self): 
+        print("woof!")
+    def feed(self): 
+        print("the dog is eating happily")
+    def play(self):
+        print(f"dog is playing with bone toy")
+```
+
+
+
+# Source - https://stackoverflow.com/a/41276151
+# Posted by Right leg, modified by community. See post 'Timeline' for change history
+# Retrieved 2026-11-30, License - CC BY-SA 3.0
+
+import folder.file as myModule
+k = myModule.Klasa()
+
+
+# Source - https://stackoverflow.com/a/41276151
+# Posted by Right leg, modified by community. See post 'Timeline' for change history
+# Retrieved 2026-11-30, License - CC BY-SA 3.0
+
+from folder import file
+k = file.Klasa()
+
+
+Ai wants me to add the moduole thingy / fix it through this: 
+
+``` py 
+import sys
+from pathlib import Path
+
+# Add the parent directory to Python's search path
+sys.path.append(str(Path(__file__).resolve().parent.parent))
+
+from CHONK.ChonkPPT4IT import Chonk
+
+# immutable
+class Brick(Chonk):
+    def __init__(self, self_capacity=4):
+        super().__init__(self_capacity)
+```
+
+comments to the thing: 
+
+``` py 
+import sys
+from pathlib import Path
+
+# Temporarily add the parent folder to Python's search path
+# so this script can find and import from the sibling 'CHONK' folder.
+sys.path.append(str(Path(__file__).resolve().parent.parent))
+
+from CHONK.ChonkPPT4IT import Chonk
+
+# Allow Python to see the sibling 'CHONK' folder one level up
+sys.path.append(str(Path(__file__).resolve().parent.parent))
+
+```
