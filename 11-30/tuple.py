@@ -1,8 +1,31 @@
+# from CHONK.ChonkPPT4IT import Chonk  
+import sys 
+from pathlib import Path 
+
+# allow Python to see CHONK folder 
+sys.path.append(str(Path(__file__).resolve().parent.parent))
+
 from CHONK.ChonkPPT4IT import Chonk 
 
+# immutable 
+class Brick(Chonk): 
+    def __init__(self, self_capacity=4): 
+        super().__init__(self_capacity)
+        self._size = 0 
+        self._data = [None] * self._capacity 
+    
+    def scoot_over(self, index, value): 
+        print("Du kan inte genomföra detta på en tuple")
+        return None 
+    
+    def yoink(self, index=-1): 
+        print("Du kan inte genomföra detta på en tuple")
+        return None 
+    
+    def hunt_n_nuke(self, value): 
+        print("Du kan inte genomföra detta på en tuple")
+        return None 
 
-
-
-
-
+c = Brick(4)
+print(c)
 
