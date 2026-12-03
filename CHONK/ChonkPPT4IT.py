@@ -132,14 +132,9 @@ class Chonk:
         print(f"Value {value} not found")
         return None 
     
-    # def clear(self): 
-    #     for i in range(0, self._size): 
-    #         if self._data[i] != None:
-    #             self._data[i] = None 
-    #         else: 
-    #             continue 
-    #     return self._data
-    #     # return self._data
+    def clear(self): 
+        self.__init__()
+        return self._data
                     
     def is_chunky(self):
         # is empty 
@@ -163,23 +158,24 @@ class Chonk:
 # print(len(c))
 # # c.yoink(-1)
 
-# c = Chonk(5)
-# b = Chonk(4)
-# b.yeet_in(43)
-# b.yeet_in(333)
-# b.yeet_in(299)
-# print(b)
-
-# b.clear()
-# print(b) 
-  
-# b.yeet_in(4)
-# b.yeet_in(7)
-# b.yeet_in(32)
-
-# c.yeet_in(545)
-# c.yeet_in(56)
+# c = Chonk(4)
+# c.yeet_in(3)
+# c.yeet_in(444)
+# c.yeet_in(343)
 # c.yeet_in(24)
+
+# b = Chonk(5)
+# b.yeet_in(44)
+# b.yeet_in(1232)
+# b.yeet_in(4325)
+# b.yeet_in(343)
 
 # print(b)
 # print(c)
+
+# b.clear()
+# print(b)
+# b.yeet_in(2)
+# b.yeet_in(4)
+
+# print(b)
