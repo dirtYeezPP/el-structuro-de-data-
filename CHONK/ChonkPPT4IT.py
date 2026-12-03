@@ -189,3 +189,13 @@ class Chonk:
 # b.yeet_in(4)
 
 # print(b)
+
+a = Chonk(4)
+a.yeet_in(2)
+a.yeet_in(2)
+a.yeet_in(5)
+a.yeet_in(76)
+
+print(a)
+
+a.count(2)
