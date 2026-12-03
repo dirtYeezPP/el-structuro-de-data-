@@ -16,7 +16,7 @@ class Brick(Chonk):
     
     def yeet_in(self, value): 
         if self._size == self._capacity: 
-            print("Du har nått gränsen av tuplen:s kapacitet")
+            print("Du har nått gränsen av tuplen:s kapacitet, kan ej genomföra detta.")
             return None 
         else: 
             super().yeet_in(value) 
