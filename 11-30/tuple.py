@@ -14,6 +14,13 @@ class Brick(Chonk):
         self._size = 0 
         self._data = [None] * self._capacity 
     
+    def yeet_in(self, value): 
+        if self._size == self._capacity: 
+            print("Du har nått gränsen av tuplen:s kapacitet")
+            return None 
+        else: 
+            super().yeet_in(value) 
+    
     def scoot_over(self, index, value): 
         print("Du kan inte genomföra detta på en tuple")
         return None 
