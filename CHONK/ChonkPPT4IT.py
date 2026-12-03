@@ -34,7 +34,7 @@ class Chonk:
         # check if the instance of class needs a bigger capacity 
         if self._size == self._capacity: 
             self._resize(self._capacity * 2)
-            print("rawr")
+            # print("rawr")
              
     def _check_n_cut(self): 
         # check if the instance of class needs a smaller capacity 
