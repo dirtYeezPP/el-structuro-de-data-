@@ -37,3 +37,13 @@ class Brick(Chonk):
 c = Brick(4)
 print(c)
 
+c.yeet_in(4)
+c.yeet_in(5)
+c.yeet_in(3)
+c.yeet_in(5)
+print(c)
+
+c.yeet_in(54)
+print(c)
+
+
