@@ -68,7 +68,17 @@ class Chonk:
     # def __del__(self): 
     #     print("Destructor called, instance deleted")
          
-    
+    def __contains__(self):
+        pass
+         
+    def count(self, value): 
+        x = 0
+        for i in range(0, self._size): 
+            if self._data[i] == value: 
+                x += 1 
+        print(f"{value} förekommer {x} gånger i listan")
+        return x 
+            
     def yeet_in(self, value):
         # append 
         self._check_n_bulk()
