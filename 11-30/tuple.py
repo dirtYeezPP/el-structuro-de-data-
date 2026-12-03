@@ -24,7 +24,8 @@ class Brick(Chonk):
     
     def hunt_n_nuke(self, value): 
         print("Du kan inte genomföra detta på en tuple")
-        return None 
+        return None  
+        
 
 c = Brick(4)
 print(c)
