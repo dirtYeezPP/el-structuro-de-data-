@@ -46,4 +46,6 @@ print(c)
 c.yeet_in(54)
 print(c)
 
+c.yoink(1)
+print(c)
 
