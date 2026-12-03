@@ -7,7 +7,7 @@ sys.path.append(str(Path(__file__).resolve().parent.parent))
 
 from CHONK.ChonkPPT4IT import Chonk 
 
-# immutable 
+# immutable --> capacity stays the same 
 class Brick(Chonk): 
     def __init__(self, self_capacity=4): 
         super().__init__(self_capacity)
