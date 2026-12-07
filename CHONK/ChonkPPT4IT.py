@@ -68,8 +68,8 @@ class Chonk:
     # def __del__(self): 
     #     print("Destructor called, instance deleted")
          
-    def __contains__(self):
-        pass
+    def __contains__(self, value):
+        return value in self._data 
          
     def count(self, value): 
         x = 0
