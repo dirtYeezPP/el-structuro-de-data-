@@ -199,3 +199,5 @@ a.yeet_in(76)
 print(a)
 
 a.count(2)
+
+print(4 in a)
