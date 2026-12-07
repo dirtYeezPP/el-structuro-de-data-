@@ -22,11 +22,8 @@ class Brick(Chonk):
         return None 
     
     def yeet_in(self, value): 
-        if self._size == self._capacity: 
-            print("Du har nått gränsen av tuplen:s kapacitet, kan ej genomföra detta.")
-            return None 
-        else: 
-            super().yeet_in(value) 
+        print("Du kan inte genomföra detta på en tuple")
+        return None 
     
     def scoot_over(self, index, value): 
         print("Du kan inte genomföra detta på en tuple")
