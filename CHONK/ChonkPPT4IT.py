@@ -78,6 +78,13 @@ class Chonk:
                 x += 1 
         print(f"{value} förekommer {x} gånger i listan")
         return x 
+    
+    def index_of(self, value): 
+        pass
+        # for i in range(0, self._size): 
+        #     if self._data[i] == value:
+        #         print(self._data[i])
+        #         return i 
             
     def yeet_in(self, value):
         # append 
@@ -190,14 +197,28 @@ class Chonk:
 
 # print(b)
 
-a = Chonk(4)
-a.yeet_in(2)
-a.yeet_in(2)
-a.yeet_in(5)
-a.yeet_in(76)
+# a = Chonk(4)
+# a.yeet_in(2)
+# a.yeet_in(2)
+# a.yeet_in(5)
+# a.yeet_in(76)
 
-print(a)
+# print(a)
 
-a.count(2)
+# a.count(2)
 
-print(4 in a)
+# print(4 in a)
+
+# b = Chonk(5)
+# b.yeet_in(4)
+# b.yeet_in(3)
+# b.yeet_in(4)
+# b.yeet_in(2)
+# b.yeet_in(7)
+# b.yeet_in(2)
+# b.yeet_in(6)
+# b.yeet_in(6)
+# b.yeet_in(8)
+
+# print(b)
+# print(b.index_of(6))
