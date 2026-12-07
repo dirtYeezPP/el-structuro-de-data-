@@ -21,15 +21,15 @@ class Brick(Chonk):
         else: 
             super().yeet_in(value) 
     
-    def scoot_over(self, index, value): 
+    def scoot_over(self): 
         print("Du kan inte genomföra detta på en tuple")
         return None 
     
-    def yoink(self, index=-1): 
+    def yoink(self): 
         print("Du kan inte genomföra detta på en tuple")
         return None 
     
-    def hunt_n_nuke(self, value): 
+    def hunt_n_nuke(self): 
         print("Du kan inte genomföra detta på en tuple")
         return None  
     
