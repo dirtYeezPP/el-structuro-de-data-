@@ -13,7 +13,10 @@ class SACK(Chonk):
     def _check_grade(self, value): 
         return value in self 
     
+    # the inherited "append" function 
     def yeet_in(self, value): 
+        self.throw_in(value)
+    
     # add --> the real way to do it with sets in python
     def throw_in(self, value): 
         if self._check_grade(value): 
