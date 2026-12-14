@@ -26,6 +26,10 @@ class SACK(Chonk):
     
     def union(self, other): 
         pass 
+    
+    def intersection(self, other): 
+        pass 
+    
     def __str__(self): 
         items = ", ".join(repr(self._data[i]) for i in range(self._size))
         return f"{{{items}}}"
