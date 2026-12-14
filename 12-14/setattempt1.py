@@ -24,6 +24,8 @@ class SACK(Chonk):
             return 
         super().yeet_in(value)
     
+    def union(self, other): 
+        pass 
     def __str__(self): 
         items = ", ".join(repr(self._data[i]) for i in range(self._size))
         return f"{{{items}}}"
