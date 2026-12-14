@@ -80,11 +80,10 @@ class Chonk:
         return x 
     
     def index_of(self, value): 
-        pass
-        # for i in range(0, self._size): 
-        #     if self._data[i] == value:
-        #         print(self._data[i])
-        #         return i 
+        for i in range(self._size): 
+            if self._data[i] == value:
+                return i 
+        raise ValueError(f"{value} finns ej i chonken")
             
     def yeet_in(self, value):
         # append 
