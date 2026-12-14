@@ -76,7 +76,7 @@ class Chonk:
         for i in range(0, self._size): 
             if self._data[i] == value: 
                 x += 1 
-        print(f"{value} förekommer {x} gånger i listan")
+        # print(f"{value} förekommer {x} gånger i listan")
         return x 
     
     def index_of(self, value): 
