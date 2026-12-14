@@ -9,13 +9,17 @@ from CHONK.ChonkPPT4IT import Chonk
 
 # immutable --> capacity stays the same 
 class Brick(Chonk): 
-    def __init__(self, items=None): 
+    def __init__(self, items=None):
         super().__init__()
-        # self._size = 0 
-        # self._data = [None] * self._capacity 
-        if items is not None: 
-            for i in items: 
-                super().yeet_in(i)
+        if items is None: 
+            return 
+        try: 
+            iter(items)
+        except TypeError: 
+            super().yeet_in(items)
+            return 
+        for item in items: 
+            super().yeet_in(item) 
     
     def __setitem__(self, index, value):
         print("nuh uh")
