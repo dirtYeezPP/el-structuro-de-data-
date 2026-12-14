@@ -6,7 +6,7 @@ from pathlib import Path
 sys.path.append(str(Path(__file__).resolve().parent.parent))
 from CHONK.ChonkPPT4IT import Chonk 
 
-class SACK(Chonk): 
+class Sack(Chonk): 
     def __init__(self, initial_capacity=4): 
         super().__init__(initial_capacity) 
         
