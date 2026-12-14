@@ -44,23 +44,9 @@ class Brick(Chonk):
     def clear(self): 
         print("Du kan inte genomföra detta på en tuple")
         return None
-
-# c = Brick(4)
-# print(c)
-
-# c.yeet_in(4)
-# c.yeet_in(5)
-# c.yeet_in(3)
-# c.yeet_in(5)
-# print(c)
-
-# c.yeet_in(54)
-# print(c)
-
-# c.yoink(1)
-# print(c)
-
-# b = Brick(3)
-# b.yeet_in(1)
-# print(b)
-
+    
+    def __str__(self): 
+        items = ", ".join(repr(self._data[i]) for i in range(self._size))
+        if self._size == 1: 
+            items += ","
+        return f"({items})"
