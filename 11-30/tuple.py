@@ -50,3 +50,12 @@ class Brick(Chonk):
         if self._size == 1: 
             items += ","
         return f"({items})"
+
+
+c = Brick([1, 2])
+b = Brick(2)
+print(c)
+print(b)
+
+a = Brick([1, 2, 3, "hey", 6, "meow", 7])
+print(a)
