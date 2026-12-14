@@ -14,6 +14,8 @@ class SACK(Chonk):
         return value in self 
     
     def yeet_in(self, value): 
+    # add --> the real way to do it with sets in python
+    def throw_in(self, value): 
         if self._check_grade(value): 
             print("Slow down bro, we only take special grades here") 
             return 
